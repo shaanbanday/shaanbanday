@@ -3,4 +3,7 @@
 Feel free to check out my website: www.shaanbanday.com
 
 ## Programming Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shaanbanday&layout=pie&langs_count=10&theme=vue&hide=java)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/top-langs-dark.svg">
+  <img alt="Pie chart of my programming languages on GitHub" src="assets/top-langs-light.svg">
+</picture>

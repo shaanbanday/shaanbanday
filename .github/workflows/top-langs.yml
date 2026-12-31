@@ -1,0 +1,32 @@
+name: Update language chart
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # daily
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: [scripts/top_langs.py]
+
+permissions:
+  contents: write
+
+concurrency: top-langs
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw chart
+        run: python3 scripts/top_langs.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if it changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update language chart"
+          git push
