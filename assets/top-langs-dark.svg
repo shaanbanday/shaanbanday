@@ -1,31 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="336" viewBox="0 0 480 336" role="img" aria-labelledby="t">
-<title id="t">Programming languages: Java 41.2%, MATLAB 17.6%, Python 11.8%, C++ 5.9%, Scilab 5.9%, Brainfuck 2.9%, C 2.9%, HTML 2.9%, HolyC 2.9%, PLpgSQL 2.9%, TypeScript 2.9%</title>
-<rect x="0.5" y="0.5" width="479" height="335" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="312" viewBox="0 0 480 312" role="img" aria-labelledby="t">
+<title id="t">Programming languages: Java 43.8%, MATLAB 18.8%, Python 9.4%, C++ 6.2%, Scilab 6.2%, Brainfuck 3.1%, C 3.1%, HolyC 3.1%, PLpgSQL 3.1%, TypeScript 3.1%</title>
+<rect x="0.5" y="0.5" width="479" height="311" rx="6" fill="#0d1117" stroke="#3d444d"/>
 <g stroke="#0d1117" stroke-width="2" stroke-linejoin="round">
-<path d="M124,156.0L124.00,56.00A100,100 0 0 1 176.64,241.02Z" fill="#e76624"/>
-<path d="M124,156.0L176.64,241.02A100,100 0 0 1 71.36,241.02Z" fill="#338ced"/>
-<path d="M124,156.0L71.36,241.02A100,100 0 0 1 27.82,183.37Z" fill="#d28e05"/>
-<path d="M124,156.0L27.82,183.37A100,100 0 0 1 24.43,146.77Z" fill="#00a888"/>
-<path d="M124,156.0L24.43,146.77A100,100 0 0 1 34.48,111.43Z" fill="#eb6263"/>
-<path d="M124,156.0L34.48,111.43A100,100 0 0 1 44.20,95.74Z" fill="#8b929c"/>
-<path d="M124,156.0L44.20,95.74A100,100 0 0 1 56.63,82.10Z" fill="#9887ef"/>
-<path d="M124,156.0L56.63,82.10A100,100 0 0 1 71.36,70.98Z" fill="#a9743f"/>
-<path d="M124,156.0L71.36,70.98A100,100 0 0 1 87.88,62.75Z" fill="#4fc0ea"/>
-<path d="M124,156.0L87.88,62.75A100,100 0 0 1 105.63,57.70Z" fill="#0aac23"/>
-<path d="M124,156.0L105.63,57.70A100,100 0 0 1 124.00,56.00Z" fill="#e24d8b"/>
+<path d="M124,144.0L124.00,44.00A100,100 0 0 1 162.27,236.39Z" fill="#e76624"/>
+<path d="M124,144.0L162.27,236.39A100,100 0 0 1 53.29,214.71Z" fill="#338ced"/>
+<path d="M124,144.0L53.29,214.71A100,100 0 0 1 25.92,163.51Z" fill="#d28e05"/>
+<path d="M124,144.0L25.92,163.51A100,100 0 0 1 25.92,124.49Z" fill="#00a888"/>
+<path d="M124,144.0L25.92,124.49A100,100 0 0 1 40.85,88.44Z" fill="#eb6263"/>
+<path d="M124,144.0L40.85,88.44A100,100 0 0 1 53.29,73.29Z" fill="#8b929c"/>
+<path d="M124,144.0L53.29,73.29A100,100 0 0 1 68.44,60.85Z" fill="#9887ef"/>
+<path d="M124,144.0L68.44,60.85A100,100 0 0 1 85.73,51.61Z" fill="#4fc0ea"/>
+<path d="M124,144.0L85.73,51.61A100,100 0 0 1 104.49,45.92Z" fill="#0aac23"/>
+<path d="M124,144.0L104.49,45.92A100,100 0 0 1 124.00,44.00Z" fill="#e24d8b"/>
 </g>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-count="14">
-<rect x="272" y="30.0" width="12" height="12" rx="3" fill="#e76624"/><text x="294" y="41.0" fill="#f0f6fc">Java</text><text x="456" y="41.0" fill="#9198a1" text-anchor="end">41.2%</text>
-<rect x="272" y="54.0" width="12" height="12" rx="3" fill="#338ced"/><text x="294" y="65.0" fill="#f0f6fc">MATLAB</text><text x="456" y="65.0" fill="#9198a1" text-anchor="end">17.6%</text>
-<rect x="272" y="78.0" width="12" height="12" rx="3" fill="#d28e05"/><text x="294" y="89.0" fill="#f0f6fc">Python</text><text x="456" y="89.0" fill="#9198a1" text-anchor="end">11.8%</text>
-<rect x="272" y="102.0" width="12" height="12" rx="3" fill="#00a888"/><text x="294" y="113.0" fill="#f0f6fc">C++</text><text x="456" y="113.0" fill="#9198a1" text-anchor="end">5.9%</text>
-<rect x="272" y="126.0" width="12" height="12" rx="3" fill="#eb6263"/><text x="294" y="137.0" fill="#f0f6fc">Scilab</text><text x="456" y="137.0" fill="#9198a1" text-anchor="end">5.9%</text>
-<rect x="272" y="150.0" width="12" height="12" rx="3" fill="#8b929c"/><text x="294" y="161.0" fill="#f0f6fc">Brainfuck</text><text x="456" y="161.0" fill="#9198a1" text-anchor="end">2.9%</text>
-<rect x="272" y="174.0" width="12" height="12" rx="3" fill="#9887ef"/><text x="294" y="185.0" fill="#f0f6fc">C</text><text x="456" y="185.0" fill="#9198a1" text-anchor="end">2.9%</text>
-<rect x="272" y="198.0" width="12" height="12" rx="3" fill="#a9743f"/><text x="294" y="209.0" fill="#f0f6fc">HTML</text><text x="456" y="209.0" fill="#9198a1" text-anchor="end">2.9%</text>
-<rect x="272" y="222.0" width="12" height="12" rx="3" fill="#4fc0ea"/><text x="294" y="233.0" fill="#f0f6fc">HolyC</text><text x="456" y="233.0" fill="#9198a1" text-anchor="end">2.9%</text>
-<rect x="272" y="246.0" width="12" height="12" rx="3" fill="#0aac23"/><text x="294" y="257.0" fill="#f0f6fc">PLpgSQL</text><text x="456" y="257.0" fill="#9198a1" text-anchor="end">2.9%</text>
-<rect x="272" y="270.0" width="12" height="12" rx="3" fill="#e24d8b"/><text x="294" y="281.0" fill="#f0f6fc">TypeScript</text><text x="456" y="281.0" fill="#9198a1" text-anchor="end">2.9%</text>
-<text x="240.0" y="314" fill="#9198a1" font-size="12" text-anchor="middle">By number of repos using each language</text>
+<rect x="272" y="30.0" width="12" height="12" rx="3" fill="#e76624"/><text x="294" y="41.0" fill="#f0f6fc">Java</text><text x="456" y="41.0" fill="#9198a1" text-anchor="end">43.8%</text>
+<rect x="272" y="54.0" width="12" height="12" rx="3" fill="#338ced"/><text x="294" y="65.0" fill="#f0f6fc">MATLAB</text><text x="456" y="65.0" fill="#9198a1" text-anchor="end">18.8%</text>
+<rect x="272" y="78.0" width="12" height="12" rx="3" fill="#d28e05"/><text x="294" y="89.0" fill="#f0f6fc">Python</text><text x="456" y="89.0" fill="#9198a1" text-anchor="end">9.4%</text>
+<rect x="272" y="102.0" width="12" height="12" rx="3" fill="#00a888"/><text x="294" y="113.0" fill="#f0f6fc">C++</text><text x="456" y="113.0" fill="#9198a1" text-anchor="end">6.2%</text>
+<rect x="272" y="126.0" width="12" height="12" rx="3" fill="#eb6263"/><text x="294" y="137.0" fill="#f0f6fc">Scilab</text><text x="456" y="137.0" fill="#9198a1" text-anchor="end">6.2%</text>
+<rect x="272" y="150.0" width="12" height="12" rx="3" fill="#8b929c"/><text x="294" y="161.0" fill="#f0f6fc">Brainfuck</text><text x="456" y="161.0" fill="#9198a1" text-anchor="end">3.1%</text>
+<rect x="272" y="174.0" width="12" height="12" rx="3" fill="#9887ef"/><text x="294" y="185.0" fill="#f0f6fc">C</text><text x="456" y="185.0" fill="#9198a1" text-anchor="end">3.1%</text>
+<rect x="272" y="198.0" width="12" height="12" rx="3" fill="#4fc0ea"/><text x="294" y="209.0" fill="#f0f6fc">HolyC</text><text x="456" y="209.0" fill="#9198a1" text-anchor="end">3.1%</text>
+<rect x="272" y="222.0" width="12" height="12" rx="3" fill="#0aac23"/><text x="294" y="233.0" fill="#f0f6fc">PLpgSQL</text><text x="456" y="233.0" fill="#9198a1" text-anchor="end">3.1%</text>
+<rect x="272" y="246.0" width="12" height="12" rx="3" fill="#e24d8b"/><text x="294" y="257.0" fill="#f0f6fc">TypeScript</text><text x="456" y="257.0" fill="#9198a1" text-anchor="end">3.1%</text>
+<text x="240.0" y="290" fill="#9198a1" font-size="12" text-anchor="middle">By number of repos using each language</text>
 </g>
 </svg>

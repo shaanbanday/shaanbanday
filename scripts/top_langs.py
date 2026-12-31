@@ -17,7 +17,7 @@ from pathlib import Path
 # ---- Settings ---------------------------------------------------------------
 USERNAME = "shaanbanday"
 HIDE_LANGUAGES = set()  # e.g. {"Java", "HTML"}
-HIDE_REPOS = set()  # e.g. {"some-repo"}
+HIDE_REPOS = {"shaanbanday", "shaanbanday.github.io"}  # this repo and my website
 MAX_SLICES = 11  # anything past this is grouped into "Other"
 
 # Language: (light mode, dark mode). Languages not listed use GitHub's colour.
