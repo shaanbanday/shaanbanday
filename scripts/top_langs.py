@@ -20,21 +20,9 @@ HIDE_LANGUAGES = set()  # e.g. {"Java", "HTML"}
 HIDE_REPOS = set()  # e.g. {"some-repo"}
 MAX_SLICES = 11  # anything past this is grouped into "Other"
 
-# Language: (light mode, dark mode). Languages not listed use GitHub's colour.
-COLORS = {
-    "Java": ("#f47230", "#e76624"),
-    "MATLAB": ("#257de0", "#338ced"),
-    "Python": ("#f2a600", "#d28e05"),
-    "C++": ("#00b894", "#00a888"),
-    "Scilab": ("#ec4647", "#eb6263"),
-    "Brainfuck": ("#5f6670", "#8b929c"),
-    "C": ("#6a4ce2", "#9887ef"),
-    "HTML": ("#8a5a2b", "#a9743f"),
-    "HolyC": ("#3fb4e0", "#4fc0ea"),
-    "PLpgSQL": ("#008a17", "#0aac23"),
-    "TypeScript": ("#ee7fac", "#e24d8b"),
-    "Other": ("#b4bac2", "#565d66"),
-}
+# Languages use GitHub's own colours, fetched with the repo data.
+# "Other" isn't a GitHub language, so it gets a grey here: (light mode, dark mode).
+OTHER_COLOR = ("#b4bac2", "#565d66")
 CAPTION = "By number of repos using each language"
 THEMES = {
     "light": {"bg": "#ffffff", "border": "#d1d9e0", "ink": "#1f2328", "muted": "#59636e"},
@@ -121,7 +109,7 @@ def draw(languages, mode):
     slices, legend, summary, start = [], [], [], 0.0
     for i, (name, count, github_color) in enumerate(languages):
         share = count / total
-        color = COLORS[name][mode == "dark"] if name in COLORS else github_color
+        color = github_color or OTHER_COLOR[mode == "dark"]
         percent = f"{share:.1%}"
         label = escape(name)
         summary.append(f"{label} {percent}")
@@ -144,7 +132,7 @@ def draw(languages, mode):
 <g stroke="{theme["bg"]}" stroke-width="2" stroke-linejoin="round">
 {newline.join(slices)}
 </g>
-<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-count="14">
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">
 {newline.join(legend)}
 <text x="{width / 2}" y="{caption_y}" fill="{theme["muted"]}" font-size="12" text-anchor="middle">{escape(CAPTION)}</text>
 </g>
